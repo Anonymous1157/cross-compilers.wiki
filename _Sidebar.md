@@ -11,7 +11,7 @@
 * [[ISL]]
 
 **Targets**
-* [[x86_64-win64-mingw32]]
+* [[x86_64-w64-mingw32]]
 * [[msp430-elf]]
 * [[avr]]
 

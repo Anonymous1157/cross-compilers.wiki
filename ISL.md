@@ -8,13 +8,13 @@ mkdir isl-build
 
 Configure ISL.
 ```
-cd mpc-build
+cd isl-build
 ../isl-0.18/configure --prefix="$HOME/.local/share/cross" --with-clang=system --with-gmp="$HOME/.local/share/cross" --enable-shared --disable-static LDFLAGS="-Wl,-rpath=$HOME/.local/share/cross/lib"
 ```
 
 If Clang isn't available, configure ISL without instead.
 ```
-cd mpc-build
+cd isl-build
 ../isl-0.18/configure --prefix="$HOME/.local/share/cross" --with-gmp="$HOME/.local/share/cross" --enable-shared --disable-static LDFLAGS="-Wl,-rpath=$HOME/.local/share/cross/lib"
 ```
 
