@@ -1,7 +1,7 @@
 [[Home]]
 
 **Info**
-* [[Assumptions]]
+* [[Notes]]
 * [[Versions used]]
 
 **Host Libraries**
