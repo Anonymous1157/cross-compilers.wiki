@@ -1,4 +1,3 @@
-# Versions used
 All of the toolchains documented here use the following package versions unless otherwise documented. They were all downloaded from official mirrors and shouldn't be too hard to track down.
 
 * avarice-2.13

@@ -1,3 +1,5 @@
+[[Home]]
+
 **Info**
 * [[Rationale]]
 * [[Versions used]]

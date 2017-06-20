@@ -1,4 +1,3 @@
-# ISL
 The order in which these libraries are built is important! ISL depends on GMP, and it can also make use of Clang if available.
 
 Extract the tarball somewhere and create a folder outside of the source directory.

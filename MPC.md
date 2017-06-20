@@ -1,4 +1,3 @@
-# MPC
 The order in which these libraries are built is important! MPC depends on GMP and MPFR.
 
 Extract the tarball somewhere and create a folder outside of the source directory.
