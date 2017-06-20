@@ -11,8 +11,13 @@ The target directory where the cross compiler(s) will be installed can be most a
 export PATH="$HOME/.local/share/cross/bin:$PATH"
 ```
 
+# Why combined trees?
+Most instructions to build cross-compilers found elsewhere on the Internet don't even mention the possibility of a combined tree build and just build Binutils, GCC, GDB, and Newlib individually. There's nothing strictly wrong with that. However, the GNU toolchain uses lots of supporting libraries like ZLib, GNU Readline, and libiberty, which seperate builds cannot share and must recompile individually as each part of the toolchain needs them. It also becomes harder to build the components with consistent configure flags. For compiler targets that use Newlib, *you can start the entire toolchain and libc building in one step* and come back later to find it ready to install.
+
+Combined trees do have a downside. The components being combined need to have been released within a few weeks of each other at most so that the master copy of the build system is compatible with all of them. Sometimes versions that work fine when built separately have compilation failures when built in a combined tree. I have observed mysterious and hard-to-understand failures compiling Binutils if the version of GCC combined "on top of it" has too new a build system.
+
 # Why the extra LDFLAGS?
-It's possible for the toolchains to fail to build with strange errors about not being able to find a working C compiler, which, when investigated, comes down to not finding a library you're sure you've built and installed and is right there in the install directory. In order to avoid this, absolutely everything for the host system is built with a linker flag to check the install directory first.
+It's possible for the toolchains to fail to build with strange errors about not being able to find a working C compiler, which, when investigated, comes down to not finding a library you're sure you've built and installed and is right there in the install directory. In order to avoid this, nearly everything for the host system is built with a linker flag to check the install directory first.
 
 When building libraries, this is appended to configure arguments:
 ```
