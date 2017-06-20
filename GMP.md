@@ -1,4 +1,4 @@
-#GMP
+# GMP
 The order in which these libraries are built is important! GMP comes first before MPC, MPFR, or ISL.
 
 Extract the tarball somewhere and create a folder outside of the source directory.
