@@ -8,7 +8,7 @@ mkdir mpfr-build
 
 Configure MPFR.
 ```
-cd gmp-build
+cd mpfr-build
 ../mpfr-3.1.5/configure --prefix="$HOME/.local/share/cross" --with-gmp="$HOME/.local/share/cross" --enable-shared --disable-static LDFLAGS="-Wl,-rpath=$HOME/.local/share/cross/lib"
 ```
 

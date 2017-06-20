@@ -6,8 +6,8 @@
 
 **Host Libraries**
 * [[GMP]]
-* [[MPC]]
 * [[MPFR]]
+* [[MPC]]
 * [[ISL]]
 
 **Targets**
